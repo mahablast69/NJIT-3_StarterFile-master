@@ -1,0 +1,75 @@
+body {
+	background: url(img/geometry.jpg);
+	margin: 0;
+}
+
+.header {
+	padding: 20px;
+	color: white;
+}
+
+.main {
+	background: #f2f2f2;
+	padding: 40px;
+}
+
+.thumbnail {
+	background: #ddd;
+	padding: 20px;
+	margin: 20px;
+	position: relative;
+}
+
+.thumbnail img {
+	border: 2px dashed black;
+	padding: 5px;
+}
+
+.score {
+	background: #39D1B4;
+	color: white;
+	width: 80px;
+	height: 80px;
+	border-radius: 50%;
+	position: absolute;
+	top: 20px;
+	right: 20px;
+	text-align: center;
+	line-height: 80px;
+}
+
+.likes {
+	background: #2ecc71;
+	color: white;
+	border: none;
+	border-radius: 30px;
+	transition: 0.5s;
+}
+
+.likes:hover {
+	background: #bff5cf;
+	color: #2ecc71;
+}
+
+.dislikes {
+	background: #e74c3c;
+	color: white;
+	border: none;
+	border-radius: 30px;
+	transition: 0.5s;
+}
+
+.dislikes:hover {
+	background: #f7b6b2;
+	color: #e74c3c;
+}
+
+.imageInfo {
+	font-size: 12px;
+	color: gray;
+}
+
+.footer {
+	text-align: center;
+	padding: 50px;
+}
